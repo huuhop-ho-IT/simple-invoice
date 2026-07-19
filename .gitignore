@@ -1,0 +1,11 @@
+# Root — covers everything in the monorepo
+node_modules/
+dist/
+coverage/
+
+# All .env variants (local, production, development, test, etc.)
+.env
+.env.*
+!.env.example
+
+mintty.exe.stackdump
